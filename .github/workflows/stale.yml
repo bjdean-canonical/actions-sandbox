@@ -16,7 +16,7 @@ jobs:
     steps:
       - uses: actions/stale@4391f3da665fdf50b6810c1a66712fb9ba21aa93 # v11.0.0
         with:
-          days-before-stale: 2
+          days-before-stale: 1
           days-before-close: -1
           stale-pr-label: stale
           stale-issue-label: stale
@@ -27,9 +27,11 @@ jobs:
           stale-pr-message: |
             This pull request has had no activity for TOO LONG! Please review it
             and provide an update when you can. It will not be closed automatically.
+            Tagging in: @bjdean
           stale-issue-message: |
             This Issue has had no activity for TOO LONG! Please review it
             and provide an update when you can. It will not be closed automatically.
+            Tagging in: @bjdean
           # Example manual escalation table (not executed by the action):
           # PR idle for 30 days: review team     @your-org/your-team
           # PR idle for 60 days: team lead       @your-org/your-leads
