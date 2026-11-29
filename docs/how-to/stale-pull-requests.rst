@@ -24,10 +24,9 @@ Do not assume that every internal participant was notified.
 
 Plan escalation
 ---------------
-
-The workflow comments contain an example escalation table. Replace it with
-your agreed owners and thresholds; it is a human playbook, not executable
-configuration. For example, a maintainer can inspect PRs labelled ``stale``
+The `workflow yaml file <https://github.com/bjdean-canonical/actions-sandbox/blob/main/.github/workflows/stale.yml>`_
+contains comments with an example of how to escalate notifications. Replace it with
+your agreed owners and thresholds. For example, a maintainer can inspect PRs labelled ``stale``
 and mention the review team, then a team lead, then a manager at agreed
 intervals. Confirm that recipients can access the repository before mentioning
 them. A static team mention in ``stale-pr-message`` alerts that team at the

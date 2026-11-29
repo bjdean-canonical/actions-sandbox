@@ -1,6 +1,6 @@
 # Brad's github actions sandbox
 
-This documentation is a sandbox. It exists purely for testing and
+This repository is a sandbox. It exists purely for testing and
 experimenting.
 
 Its contents may change, move or disappear at any time, without notice.

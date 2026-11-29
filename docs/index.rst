@@ -1,18 +1,6 @@
 Brad's github actions sandbox
 =============================
 
-This documentation is a sandbox. It exists purely for testing and
-experimenting.
-
-Its contents may change, move or disappear at any time, without notice.
-Some pages may be broken or incomplete, sometimes on purpose, as part of
-that testing.
-
-Even so, you are welcome to read along and take anything useful from what I
-try out here. Please don't rely on it as a stable or authoritative
-reference.
-
-See: https://en.wikipedia.org/wiki/Sandbox_(software_development)
 
 Detecting and escalating stale issues and PRs
 ---------------------------------------------
@@ -26,7 +14,23 @@ After :doc:`configuring the stale action </how-to/stale-pull-requests/>` is conf
 Points to review:
 
 * I started this test only looking at PRs (so there are specific mentions of PRs and not Issues) and then decided I wanted both to be handled. So some of the docs mention PRs but can be taken to mean both.
-* It's possible to cause notifications to be sent by configuring the message with an ``@username`` or ``@team-name``. In `the workflow yaml file <https://github.com/bjdean-canonical/actions-sandbox/blob/main/.github/workflows/stale.yml>`_ I have included a commented approach which would use multiple configuration of stale which would tag ``@different-groups`` after longer and longer stale periods. This is probably sufficient.
+* It's possible to cause notifications to be sent by configuring the message with an ``@username`` or ``@organization/team-slug``. In `the workflow yaml file <https://github.com/bjdean-canonical/actions-sandbox/blob/main/.github/workflows/stale.yml>`_ I have included a commented approach which would use multiple configuration of stale which would tag ``@organization/escalation-team-slug`` after longer and longer stale periods. This is probably sufficient.
+
+A sandbox?
+----------
+
+This repository is a sandbox. It exists purely for testing and
+experimenting.
+
+Its contents may change, move or disappear at any time, without notice.
+Some pages may be broken or incomplete, sometimes on purpose, as part of
+that testing.
+
+Even so, you are welcome to read along and take anything useful from what I
+try out here. Please don't rely on it as a stable or authoritative
+reference.
+
+See: https://en.wikipedia.org/wiki/Sandbox_(software_development)
 
 .. toctree::
     :maxdepth: 2
