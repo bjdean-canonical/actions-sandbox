@@ -72,7 +72,7 @@ html_context = {
         # TODO: Specify your project's license.
         # For the name, we recommend using the standard shorthand identifier from
         # https://spdx.org/licenses
-        "name": "GPLv3",
+        "name": "CC-BY-SA-3.0",
         # TODO: Link directly to your project's license statement.
         "url": "https://github.com/bjdean-canonical/actions-sandbox/blob/main/LICENSE",
     },
