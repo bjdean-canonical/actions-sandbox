@@ -5,13 +5,15 @@ The repository workflow is ``.github/workflows/stale.yml``. For the complete
 list and semantics of inputs, permissions, and outputs, see the
 `actions/stale v11 documentation <https://github.com/actions/stale/tree/v11.0.0>`_.
 
+I started with this configuration - focused on PRs but not Issues - but then realised I wanted the same logic to apply for both. Note (as per the example below) it's possible to configure this action to manage PRs and Issues differently:
+
 .. list-table::
    :header-rows: 1
 
    * - Setting
      - Repository policy
-   * - Trigger
-     - Daily at 03:17 UTC; also manually dispatchable
+   * - Scheduled
+     - ``cron: '17 3 * * *``; also manually dispatchable
    * - ``days-before-pr-stale``
      - 30 days of inactivity
    * - ``days-before-issue-stale``
@@ -27,13 +29,27 @@ list and semantics of inputs, permissions, and outputs, see the
    * - ``stale-pr-message``
      - Request a review; state that no auto-close occurs
 
-The action is pinned to a commit of v11.0.0. It uses the default GitHub token
-with ``actions: write`` for persisted processing state and ``issues: write``
-and ``pull-requests: write`` for the action's operations. It does not request
-``contents: write`` or delete branches. The default operation limit can delay
-processing across runs. Scheduled runs can also be delayed by GitHub.
+Having realised I wanted to handle both PRs and Issues the same, I found the action handily includes inclusive config options so you do not need to repeat your config options:
 
-The message is a PR comment, not an email or a configurable escalation
-service. GitHub handles delivery to subscribers and explicitly mentioned
-eligible users or teams. There are no default mentions, automatic recipient
-discovery, repeated timed reminders, or escalation stages.
+.. list-table::
+   :header-rows: 1
+
+   * - Setting
+     - Repository policy
+   * - Scheduled
+     - ``cron: '17 3 * * *``; also manually dispatchable
+   * - ``days-before-stale``
+     - 30 days of inactivity
+   * - ``days-before-close``
+     - ``-1``: disable automatic closure
+   * - ``remove-stale-when-updated``
+     - ``true``
+   * - ``stale-pr-label``
+     - ``stale``
+   * - ``stale-issue-label``
+     - ``stale``
+   * - ``stale-pr-message``
+     - Request a review; state that no auto-close occurs
+   * - ``stale-issue-message``
+     - Request a review; state that no auto-close occurs
+

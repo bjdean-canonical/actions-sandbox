@@ -25,7 +25,8 @@ After :doc:`configuring the stale action </how-to/stale-pull-requests/>` is conf
 
 Points to review:
 
-* It's possible to cause notifications to be sent by configuring the message with an ``@username`` or ``@team-name`` but there is not currently a way (I think) to build an escalation plan. If not - this would be a good feature to add and submit.
+* I started this test only looking at PRs (so there are specific mentions of PRs and not Issues) and then decided I wanted both to be handled. So some of the docs mention PRs but can be taken to mean both.
+* It's possible to cause notifications to be sent by configuring the message with an ``@username`` or ``@team-name``. In `the workflow yaml file <https://github.com/bjdean-canonical/actions-sandbox/blob/main/.github/workflows/stale.yml>`_ I have included a commented approach which would use multiple configuration of stale which would tag ``@different-groups`` after longer and longer stale periods. This is probably sufficient.
 
 .. toctree::
     :maxdepth: 2
