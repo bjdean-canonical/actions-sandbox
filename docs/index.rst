@@ -30,7 +30,7 @@ Even so, you are welcome to read along and take anything useful from what I
 try out here. Please don't rely on it as a stable or authoritative
 reference.
 
-See: https://en.wikipedia.org/wiki/Sandbox_(software_development)
+See: `<https://en.wikipedia.org/wiki/Sandbox_(software_development)>`_
 
 .. toctree::
     :maxdepth: 2
